@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Di  chuyển hình ảnh </title>
+</head>
+<body>
+<div>
+    <img id ="Pic" src="https://weart.vn/wp-content/uploads/2025/06/chu-tho-hoat-hinh-dang-yeu-cam-cu-ca-rot-hinh-chia-khoa.jpg" style="width:300px">
+<p>Bấm vào Move con thỏ sẽ di chuyển xuống dưới <p>
+    <Input type="button" value="Move" onclick="Move()">
+</div>
+
+  <script>
+ let junsi = null
+ junsi = document.getElementById("Pic")
+ function Doitc() {
+     junsi = document.getElementById("Pic")
+     junsi.style.position = "relative"
+     junsi.style.top = "0px"
+ }
+ function Move() {
+     junsi.style.top = parseInt(junsi.style.top) + 10 + 'px'
+
+ }
+ window.onload = Doitc
+
+
+  </script>
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
